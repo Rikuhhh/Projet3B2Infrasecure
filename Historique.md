@@ -2,3 +2,4 @@
 sources : https://gist.github.com/BAzarmehr/5c642f955ca1a0cb1162508ae983948a
           https://community.cisco.com/t5/networking-knowledge-base/ccna-command-summary/ta-p/4041776
 
+09/12 : scuplture de l'infrastructure sur packet tracer
