@@ -4,4 +4,6 @@ sources : https://gist.github.com/BAzarmehr/5c642f955ca1a0cb1162508ae983948a
 
 09/12 : scuplture de l'infrastructure sur packet tracer
 
-11/12 : début config
+11/12 : début config & doc
+
+14/12 : fin config & doc
